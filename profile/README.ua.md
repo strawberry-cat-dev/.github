@@ -12,7 +12,7 @@
 
 -----
 
-### *(Трохи про нас? 🇺🇦 [Switch to English](https://github.com/strawberry-cat-dev/.github/blob/main/README.md))*
+### *(Трохи про нас? 🇺🇦 [Switch to English](https://github.com/strawberry-cat-dev/.github/blob/main/profile/README.md))*
 
 ## 🛠 Наш Пухнастий Технологічний Стек
 
