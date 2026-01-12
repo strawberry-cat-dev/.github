@@ -12,7 +12,7 @@ We cut through the noise, bureaucracy, and overcomplicated processes. Instead, w
 
 -----
 
-### *(A little bit of home? 🇺🇦 [Перейти на українську](https://github.com/strawberry-cat-dev/.github/blob/main/profile/README.ua.md))*
+### *(A little bit of home? 🇺🇦 [Перейти на українську](https://github.com/strawberry-cat-dev/.github/blob/main/profile/README.uk.md))*
 
 ## 🛠 Our Purrfect Technology Stack
 
